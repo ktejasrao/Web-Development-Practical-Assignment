@@ -1,0 +1,31 @@
+
+/* Futuristic theme */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@300;400;600&display=swap');
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; padding: 24px; font-family: Poppins, Arial, sans-serif; color: #f5f5f5; line-height: 1.6;
+  background: radial-gradient(circle at 15% 20%, #3a000866 0, transparent 35%), radial-gradient(circle at 85% 80%, #2a000566 0, transparent 35%), #050505;
+  background-attachment: fixed; }
+h1, h2 { font-family: Orbitron, Arial, sans-serif; letter-spacing: 1px; }
+h1 { text-align: center; color: #ff1f3d; text-shadow: 0 0 6px rgba(255,255,255,.15); }
+h2 { color: #ff6b6b; }
+.glass { background: rgba(255,255,255,.06); border: 1px solid rgba(255,31,61,.35); border-radius: 20px; padding: 28px;
+  backdrop-filter: blur(14px); box-shadow: 0 0 8px rgba(0,0,0,.45); animation: rise .8s ease both; }
+input, select { width: 100%; padding: 11px; margin: 5px 0 8px; border-radius: 10px; border: 1px solid #5c1a22; background: #141414; color: #fff; color-scheme: dark; font: inherit; }
+input:focus, select:focus { outline: none; border-color: #ff1f3d; box-shadow: 0 0 8px rgba(0,0,0,.45); }
+button { padding: 11px 22px; border: 0; border-radius: 30px; background: linear-gradient(90deg, #b30000, #ff1f3d); color: #fff; font: 600 15px Poppins, Arial, sans-serif; cursor: pointer; transition: .3s; }
+button:hover { transform: translateY(-3px); box-shadow: 0 0 8px rgba(0,0,0,.45); }
+@keyframes rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+body { padding: 0 16px 30px; }
+html { scroll-behavior: smooth; }
+header { text-align: center; padding: 70px 0 40px; }
+header h1 { font-size: clamp(2rem, 7vw, 3.6rem); margin: 0 0 8px; }
+.tag { color: #ff6b6b; margin-bottom: 24px; }
+nav a { display: inline-block; margin: 5px; padding: 7px 18px; border: 1px solid #ff1f3d; border-radius: 30px; color: #fff; text-decoration: none; transition: .3s; }
+nav a:hover { background: #ff1f3d; color: #050505; box-shadow: 0 0 8px rgba(0,0,0,.45); }
+section { max-width: 720px; margin: 24px auto; transition: transform .3s; }
+section:hover { transform: translateY(-6px); }
+#skillList { display: flex; flex-wrap: wrap; gap: 12px; padding: 0; list-style: none; }
+#skillList li { padding: 8px 18px; border-radius: 30px; background: linear-gradient(90deg,#b30000,#ff1f3d); }
+#email { color: #ff1f3d; overflow-wrap: anywhere; }
+.profile { width: 170px; height: 170px; object-fit: cover; border-radius: 50%; padding: 4px; background: linear-gradient(45deg,#ff1f3d,#ff6b6b); box-shadow: 0 0 8px rgba(0,0,0,.45); margin-bottom: 16px; }
